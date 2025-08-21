@@ -1,0 +1,14 @@
+﻿# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build Folders
+bin/
+obj/
+
+# Logs and system files
+*.log
+*.DS_Store

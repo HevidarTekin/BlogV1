@@ -1,0 +1,39 @@
+﻿<div class="mainbar">
+    <div class="article">
+        <h2><span>İletişim</span></h2>
+        <div class="clr"></div>
+        <p>
+            Bizimle iletişime geçmek için aşağıdaki formu kullanabilir veya doğrudan e-posta yoluyla mesaj gönderebilirsiniz.
+            Her türlü soru, öneri veya geri bildirim için size en kısa sürede dönüş yapacağız.
+        </p>
+        <ul>
+            <li><strong>Email:</strong> <a href="mailto:hevidar.tekinn@gmail.com">hevidar.tekinn@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/HevidarTekin" target="_blank">hevidartekin</a></li>
+            <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/hevidar-tekin-4242792a4" target="_blank">Hevidar Tekin</a></li>
+        </ul>
+    </div>
+    <div class="article">
+        <h2><span>Bize Mail</span> Gönder</h2>
+        <div class="clr"></div>
+        <form action="/Blogs/CreateContact" method="post" id="contactform">
+            <ol>
+                <li>
+                    <label for="name">İsim (zorunlu)</label>
+                    <input id="name" name="name" class="text" required placeholder="Adınızı giriniz" />
+                </li>
+                <li>
+                    <label for="email">Email Adresi (zorunlu)</label>
+                    <input id="email" name="email" class="text" required placeholder="Email adresinizi giriniz" />
+                </li>
+                <li>
+                    <label for="message">Mesajınız</label>
+                    <textarea id="message" name="message" rows="8" cols="50" placeholder="Mesajınızı yazınız"></textarea>
+                </li>
+                <li>
+                    <input type="image" name="imageField" id="imageField" src="/images/submit.gif" class="send" />
+                    <div class="clr"></div>
+                </li>
+            </ol>
+        </form>
+    </div>
+</div>
